@@ -1,0 +1,6 @@
+exports.crearCliente = (req, res) => {
+  const { nombre, correo } = req.body;
+  // Aquí podrías guardar en una base de datos
+  res.status(201).json({ mensaje: 'Cliente creado', datos: { nombre, correo } });
+};
+ 

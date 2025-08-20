@@ -1,0 +1,43 @@
+body{
+    background-image: url(../FOTOS/fondo.avif);
+}
+
+h1{
+    text-align: center;
+    font-family: 'dancing script', cursive;
+    background-color: #84AE92;
+    padding: 20px;
+}
+.catalogo{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: auto;
+    max-width: fit-content;
+    
+}
+.libro{
+    border: 2px solid black;
+    margin: 15px;
+    font-family: cursive;
+    text-align: center;
+    background-color: #DEE8CE;
+}
+#titulo{
+    background-color: #BB6653;
+    padding: 10px;
+}
+#au{
+    background-color: #E1AA36;
+    padding: 5px;
+    margin: 35px;
+    border-radius: 8px
+    
+}
+.ver-mas{
+    background-color: #84AE92;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
